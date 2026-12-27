@@ -1,0 +1,38 @@
+{
+  "cal": {
+    "attempted": 204,
+    "capped": 0,
+    "changed": 134,
+    "changed_edits": 167,
+    "edits": 894,
+    "valid": 137,
+    "valid_edits": 177
+  },
+  "test": {
+    "attempted": 1276,
+    "capped": 1,
+    "changed": 875,
+    "changed_edits": 1162,
+    "edits": 5504,
+    "valid": 878,
+    "valid_edits": 1226
+  },
+  "train": {
+    "attempted": 1911,
+    "capped": 0,
+    "changed": 1246,
+    "changed_edits": 1649,
+    "edits": 8793,
+    "valid": 1254,
+    "valid_edits": 1768
+  },
+  "tune": {
+    "attempted": 838,
+    "capped": 0,
+    "changed": 618,
+    "changed_edits": 758,
+    "edits": 3710,
+    "valid": 625,
+    "valid_edits": 802
+  }
+}

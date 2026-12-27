@@ -1,0 +1,13 @@
+{
+  "creator": "Boudewijn van Dongen",
+  "title": "BPI Challenge 2017",
+  "publisher": "4TU.Centre for Research Data",
+  "year": 2017,
+  "version": 1,
+  "doi": "10.4121/uuid:5f3067df-f10b-45da-b98b-86ae4c7a310b",
+  "terms": "4TU General Terms of Use https://doi.org/10.4121/resource:terms_of_use",
+  "scope": "Local research only. No redistribution of original or derived rows.",
+  "file": "BPI2017.xes.gz",
+  "bytes": 29658747,
+  "sha256": "183c5e5189282779c811c78c33ff936351b3dd201165d612211fc220936f8249"
+}

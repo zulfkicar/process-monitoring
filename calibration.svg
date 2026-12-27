@@ -1,0 +1,197 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="593" viewBox="0 0 1000 593" role="img" aria-labelledby="title desc">
+<title id="title">Predicted and actual rates of incomplete applications</title><desc id="desc">The closer a point is to the diagonal, the closer the prediction was to the actual rate.</desc>
+<rect width="100%" height="100%" fill="white"/>
+<g font-family="Arial, Helvetica, sans-serif" fill="#181819">
+<circle cx="86" cy="21" r="7" fill="none" stroke="#181819" stroke-width="2.4"/>
+<text x="103" y="26" font-weight="400" font-size="14" fill="#181819" text-anchor="start">Events only</text>
+<path d="M268 15l6 11h-12Z" fill="#ae183e" stroke="white" stroke-width=".8"/>
+<text x="284" y="26" font-weight="400" font-size="14" fill="#181819" text-anchor="start">With offer links</text>
+<line x1="449" y1="21" x2="482" y2="21" stroke="#53565c" stroke-width="1.6" stroke-dasharray="6 5"/>
+<text x="493" y="26" font-weight="400" font-size="14" fill="#181819" text-anchor="start">Predicted = actual</text>
+<text x="968" y="26" font-weight="400" font-size="14" fill="#53565c" text-anchor="end">October–December 2016</text>
+<text x="191" y="65" font-weight="700" font-size="15" fill="#181819" text-anchor="middle">All applications  (n = 7,806)</text>
+<line x1="78" y1="87" x2="78" y2="313" stroke="#181819" stroke-width="1.2"/>
+<line x1="78" y1="313" x2="304" y2="313" stroke="#181819" stroke-width="1.2"/>
+<line x1="78" y1="313" x2="304" y2="87" stroke="#53565c" stroke-width="1.5" stroke-dasharray="6 5"/>
+<line x1="73" y1="313.0" x2="78" y2="313.0" stroke="#181819" stroke-width="1.2"/>
+<text x="68" y="318.0" font-weight="400" font-size="13" fill="#181819" text-anchor="end">25</text>
+<line x1="78.0" y1="313" x2="78.0" y2="318" stroke="#181819" stroke-width="1.2"/>
+<text x="78.0" y="336" font-weight="400" font-size="13" fill="#181819" text-anchor="middle">25</text>
+<line x1="73" y1="267.8" x2="78" y2="267.8" stroke="#181819" stroke-width="1.2"/>
+<text x="68" y="272.8" font-weight="400" font-size="13" fill="#181819" text-anchor="end">35</text>
+<line x1="123.2" y1="313" x2="123.2" y2="318" stroke="#181819" stroke-width="1.2"/>
+<text x="123.2" y="336" font-weight="400" font-size="13" fill="#181819" text-anchor="middle">35</text>
+<line x1="73" y1="222.6" x2="78" y2="222.6" stroke="#181819" stroke-width="1.2"/>
+<text x="68" y="227.6" font-weight="400" font-size="13" fill="#181819" text-anchor="end">45</text>
+<line x1="168.4" y1="313" x2="168.4" y2="318" stroke="#181819" stroke-width="1.2"/>
+<text x="168.4" y="336" font-weight="400" font-size="13" fill="#181819" text-anchor="middle">45</text>
+<line x1="73" y1="177.4" x2="78" y2="177.4" stroke="#181819" stroke-width="1.2"/>
+<text x="68" y="182.4" font-weight="400" font-size="13" fill="#181819" text-anchor="end">55</text>
+<line x1="213.6" y1="313" x2="213.6" y2="318" stroke="#181819" stroke-width="1.2"/>
+<text x="213.6" y="336" font-weight="400" font-size="13" fill="#181819" text-anchor="middle">55</text>
+<line x1="73" y1="132.2" x2="78" y2="132.2" stroke="#181819" stroke-width="1.2"/>
+<text x="68" y="137.2" font-weight="400" font-size="13" fill="#181819" text-anchor="end">65</text>
+<line x1="258.8" y1="313" x2="258.8" y2="318" stroke="#181819" stroke-width="1.2"/>
+<text x="258.8" y="336" font-weight="400" font-size="13" fill="#181819" text-anchor="middle">65</text>
+<line x1="73" y1="87.0" x2="78" y2="87.0" stroke="#181819" stroke-width="1.2"/>
+<text x="68" y="92.0" font-weight="400" font-size="13" fill="#181819" text-anchor="end">75</text>
+<line x1="304.0" y1="313" x2="304.0" y2="318" stroke="#181819" stroke-width="1.2"/>
+<text x="304.0" y="336" font-weight="400" font-size="13" fill="#181819" text-anchor="middle">75</text>
+<text x="18" y="200" font-weight="400" font-size="14" fill="#181819" text-anchor="middle" transform="rotate(-90 18 200)">Marked incomplete (%)</text>
+<text x="18" y="416" font-weight="400" font-size="14" fill="#181819" text-anchor="middle" transform="rotate(-90 18 416)">Share of cases (%)</text>
+<text x="191" y="358" font-weight="400" font-size="14" fill="#181819" text-anchor="middle">Predicted risk (%)</text>
+<line x1="78" y1="381" x2="78" y2="461" stroke="#181819" stroke-width="1.2"/>
+<line x1="78" y1="461" x2="304" y2="461" stroke="#181819" stroke-width="1.2"/>
+<line x1="73" y1="461.0" x2="78" y2="461.0" stroke="#181819" stroke-width="1.2"/>
+<text x="68" y="465.0" font-weight="400" font-size="13" fill="#181819" text-anchor="end">0</text>
+<line x1="73" y1="421.0" x2="78" y2="421.0" stroke="#181819" stroke-width="1.2"/>
+<text x="68" y="425.0" font-weight="400" font-size="13" fill="#181819" text-anchor="end">30</text>
+<line x1="73" y1="381.0" x2="78" y2="381.0" stroke="#181819" stroke-width="1.2"/>
+<text x="68" y="385.0" font-weight="400" font-size="13" fill="#181819" text-anchor="end">60</text>
+<text x="115.66666666666666" y="480" font-weight="400" font-size="13" fill="#181819" text-anchor="middle">30–40</text>
+<circle cx="69" cy="497" r="7" fill="none" stroke="#181819" stroke-width="2.4"/>
+<text x="115.66666666666666" y="502" font-weight="400" font-size="13" fill="#181819" text-anchor="middle">3,823</text>
+<circle cx="136.05811639272855" cy="254.20925974365684" r="7" fill="none" stroke="#181819" stroke-width="2.4"/>
+<rect x="97.66666666666666" y="395.6998035699035" width="17" height="65.30019643009649" fill="white" stroke="#181819" stroke-width="1.25"/>
+<path d="M69 510l6 11h-12Z" fill="#ae183e" stroke="white" stroke-width=".8"/>
+<text x="115.66666666666666" y="521" font-weight="400" font-size="13" fill="#181819" text-anchor="middle">3,775</text>
+<path d="M135.84510597572364 249.01827814569538l6 11h-12Z" fill="#ae183e" stroke="white" stroke-width=".8"/>
+<rect x="116.66666666666666" y="396.51968571184557" width="17" height="64.48031428815443" fill="#ae183e" stroke="#ae183e" stroke-width="1.25"/>
+<text x="191.0" y="480" font-weight="400" font-size="13" fill="#181819" text-anchor="middle">40–50</text>
+<text x="191.0" y="502" font-weight="400" font-size="13" fill="#181819" text-anchor="middle">3,917</text>
+<circle cx="156.85632923998725" cy="223.82895072759766" r="7" fill="none" stroke="#181819" stroke-width="2.4"/>
+<rect x="173.0" y="394.09420104193356" width="17" height="66.90579895806644" fill="white" stroke="#181819" stroke-width="1.25"/>
+<text x="191.0" y="521" font-weight="400" font-size="13" fill="#181819" text-anchor="middle">3,972</text>
+<path d="M156.80730936777522 217.1007049345418l6 11h-12Z" fill="#ae183e" stroke="white" stroke-width=".8"/>
+<rect x="192.0" y="393.15475275429156" width="17" height="67.84524724570844" fill="#ae183e" stroke="#ae183e" stroke-width="1.25"/>
+<text x="266.33333333333337" y="480" font-weight="400" font-size="13" fill="#181819" text-anchor="middle">50–60</text>
+<text x="266.33333333333337" y="502" font-weight="400" font-size="13" fill="#181819" text-anchor="middle">43</text>
+<circle cx="202.1584142390579" cy="173.72093023255815" r="7" fill="none" stroke="#181819" stroke-width="2.4"/>
+<rect x="248.33333333333337" y="460.26552224784353" width="17" height="0.7344777521564652" fill="white" stroke="#181819" stroke-width="1.25"/>
+<text x="266.33333333333337" y="521" font-weight="400" font-size="13" fill="#181819" text-anchor="middle">41</text>
+<path d="M207.02228949746083 199.5121951219512l6 11h-12Z" fill="#ae183e" stroke="white" stroke-width=".8"/>
+<rect x="267.33333333333337" y="460.2996840037578" width="17" height="0.7003159962421819" fill="#ae183e" stroke="#ae183e" stroke-width="1.25"/>
+<text x="510" y="65" font-weight="700" font-size="15" fill="#181819" text-anchor="middle">Multiple offers  (n = 1,276)</text>
+<line x1="397" y1="87" x2="397" y2="313" stroke="#181819" stroke-width="1.2"/>
+<line x1="397" y1="313" x2="623" y2="313" stroke="#181819" stroke-width="1.2"/>
+<line x1="397" y1="313" x2="623" y2="87" stroke="#53565c" stroke-width="1.5" stroke-dasharray="6 5"/>
+<line x1="392" y1="313.0" x2="397" y2="313.0" stroke="#181819" stroke-width="1.2"/>
+<text x="387" y="318.0" font-weight="400" font-size="13" fill="#181819" text-anchor="end">25</text>
+<line x1="397.0" y1="313" x2="397.0" y2="318" stroke="#181819" stroke-width="1.2"/>
+<text x="397.0" y="336" font-weight="400" font-size="13" fill="#181819" text-anchor="middle">25</text>
+<line x1="392" y1="267.8" x2="397" y2="267.8" stroke="#181819" stroke-width="1.2"/>
+<text x="387" y="272.8" font-weight="400" font-size="13" fill="#181819" text-anchor="end">35</text>
+<line x1="442.2" y1="313" x2="442.2" y2="318" stroke="#181819" stroke-width="1.2"/>
+<text x="442.2" y="336" font-weight="400" font-size="13" fill="#181819" text-anchor="middle">35</text>
+<line x1="392" y1="222.6" x2="397" y2="222.6" stroke="#181819" stroke-width="1.2"/>
+<text x="387" y="227.6" font-weight="400" font-size="13" fill="#181819" text-anchor="end">45</text>
+<line x1="487.4" y1="313" x2="487.4" y2="318" stroke="#181819" stroke-width="1.2"/>
+<text x="487.4" y="336" font-weight="400" font-size="13" fill="#181819" text-anchor="middle">45</text>
+<line x1="392" y1="177.4" x2="397" y2="177.4" stroke="#181819" stroke-width="1.2"/>
+<text x="387" y="182.4" font-weight="400" font-size="13" fill="#181819" text-anchor="end">55</text>
+<line x1="532.6" y1="313" x2="532.6" y2="318" stroke="#181819" stroke-width="1.2"/>
+<text x="532.6" y="336" font-weight="400" font-size="13" fill="#181819" text-anchor="middle">55</text>
+<line x1="392" y1="132.2" x2="397" y2="132.2" stroke="#181819" stroke-width="1.2"/>
+<text x="387" y="137.2" font-weight="400" font-size="13" fill="#181819" text-anchor="end">65</text>
+<line x1="577.8" y1="313" x2="577.8" y2="318" stroke="#181819" stroke-width="1.2"/>
+<text x="577.8" y="336" font-weight="400" font-size="13" fill="#181819" text-anchor="middle">65</text>
+<line x1="392" y1="87.0" x2="397" y2="87.0" stroke="#181819" stroke-width="1.2"/>
+<text x="387" y="92.0" font-weight="400" font-size="13" fill="#181819" text-anchor="end">75</text>
+<line x1="623.0" y1="313" x2="623.0" y2="318" stroke="#181819" stroke-width="1.2"/>
+<text x="623.0" y="336" font-weight="400" font-size="13" fill="#181819" text-anchor="middle">75</text>
+<text x="510" y="358" font-weight="400" font-size="14" fill="#181819" text-anchor="middle">Predicted risk (%)</text>
+<line x1="397" y1="381" x2="397" y2="461" stroke="#181819" stroke-width="1.2"/>
+<line x1="397" y1="461" x2="623" y2="461" stroke="#181819" stroke-width="1.2"/>
+<line x1="392" y1="461.0" x2="397" y2="461.0" stroke="#181819" stroke-width="1.2"/>
+<text x="387" y="465.0" font-weight="400" font-size="13" fill="#181819" text-anchor="end">0</text>
+<line x1="392" y1="421.0" x2="397" y2="421.0" stroke="#181819" stroke-width="1.2"/>
+<text x="387" y="425.0" font-weight="400" font-size="13" fill="#181819" text-anchor="end">30</text>
+<line x1="392" y1="381.0" x2="397" y2="381.0" stroke="#181819" stroke-width="1.2"/>
+<text x="387" y="385.0" font-weight="400" font-size="13" fill="#181819" text-anchor="end">60</text>
+<text x="434.6666666666667" y="480" font-weight="400" font-size="13" fill="#181819" text-anchor="middle">30–40</text>
+<circle cx="388" cy="497" r="7" fill="none" stroke="#181819" stroke-width="2.4"/>
+<text x="434.6666666666667" y="502" font-weight="400" font-size="13" fill="#181819" text-anchor="middle">650</text>
+<circle cx="450.3094900776863" cy="256.32615384615383" r="7" fill="none" stroke="#181819" stroke-width="2.4"/>
+<rect x="416.6666666666667" y="393.0794148380355" width="17" height="67.92058516196448" fill="white" stroke="#181819" stroke-width="1.25"/>
+<path d="M388 510l6 11h-12Z" fill="#ae183e" stroke="white" stroke-width=".8"/>
+<text x="434.6666666666667" y="521" font-weight="400" font-size="13" fill="#181819" text-anchor="middle">637</text>
+<path d="M449.96875793671916 254.66875981161695l6 11h-12Z" fill="#ae183e" stroke="white" stroke-width=".8"/>
+<rect x="435.6666666666667" y="394.43782654127483" width="17" height="66.56217345872517" fill="#ae183e" stroke="#ae183e" stroke-width="1.25"/>
+<text x="510.0" y="480" font-weight="400" font-size="13" fill="#181819" text-anchor="middle">40–50</text>
+<text x="510.0" y="502" font-weight="400" font-size="13" fill="#181819" text-anchor="middle">597</text>
+<circle cx="480.7289961735478" cy="214.76381909547737" r="7" fill="none" stroke="#181819" stroke-width="2.4"/>
+<rect x="492.0" y="398.61755485893417" width="17" height="62.38244514106583" fill="white" stroke="#181819" stroke-width="1.25"/>
+<text x="510.0" y="521" font-weight="400" font-size="13" fill="#181819" text-anchor="middle">613</text>
+<path d="M479.55525263824234 203.2169657422512l6 11h-12Z" fill="#ae183e" stroke="white" stroke-width=".8"/>
+<rect x="511.0" y="396.9456635318704" width="17" height="64.05433646812958" fill="#ae183e" stroke="#ae183e" stroke-width="1.25"/>
+<text x="585.3333333333334" y="480" font-weight="400" font-size="13" fill="#181819" text-anchor="middle">50–60</text>
+<text x="585.3333333333334" y="502" font-weight="400" font-size="13" fill="#181819" text-anchor="middle">23</text>
+<circle cx="515.7731146828257" cy="131.2173913043478" r="7" fill="none" stroke="#181819" stroke-width="2.4"/>
+<rect x="567.3333333333334" y="458.59665621734587" width="17" height="2.403343782654133" fill="white" stroke="#181819" stroke-width="1.25"/>
+<text x="585.3333333333334" y="521" font-weight="400" font-size="13" fill="#181819" text-anchor="middle">20</text>
+<path d="M515.4788262918452 148.8l6 11h-12Z" fill="#ae183e" stroke="white" stroke-width=".8"/>
+<rect x="586.3333333333334" y="458.9101358411703" width="17" height="2.0898641588296982" fill="#ae183e" stroke="#ae183e" stroke-width="1.25"/>
+<text x="829" y="65" font-weight="700" font-size="15" fill="#181819" text-anchor="middle">One offer  (n = 6,530)</text>
+<line x1="716" y1="87" x2="716" y2="313" stroke="#181819" stroke-width="1.2"/>
+<line x1="716" y1="313" x2="942" y2="313" stroke="#181819" stroke-width="1.2"/>
+<line x1="716" y1="313" x2="942" y2="87" stroke="#53565c" stroke-width="1.5" stroke-dasharray="6 5"/>
+<line x1="711" y1="313.0" x2="716" y2="313.0" stroke="#181819" stroke-width="1.2"/>
+<text x="706" y="318.0" font-weight="400" font-size="13" fill="#181819" text-anchor="end">25</text>
+<line x1="716.0" y1="313" x2="716.0" y2="318" stroke="#181819" stroke-width="1.2"/>
+<text x="716.0" y="336" font-weight="400" font-size="13" fill="#181819" text-anchor="middle">25</text>
+<line x1="711" y1="267.8" x2="716" y2="267.8" stroke="#181819" stroke-width="1.2"/>
+<text x="706" y="272.8" font-weight="400" font-size="13" fill="#181819" text-anchor="end">35</text>
+<line x1="761.2" y1="313" x2="761.2" y2="318" stroke="#181819" stroke-width="1.2"/>
+<text x="761.2" y="336" font-weight="400" font-size="13" fill="#181819" text-anchor="middle">35</text>
+<line x1="711" y1="222.6" x2="716" y2="222.6" stroke="#181819" stroke-width="1.2"/>
+<text x="706" y="227.6" font-weight="400" font-size="13" fill="#181819" text-anchor="end">45</text>
+<line x1="806.4" y1="313" x2="806.4" y2="318" stroke="#181819" stroke-width="1.2"/>
+<text x="806.4" y="336" font-weight="400" font-size="13" fill="#181819" text-anchor="middle">45</text>
+<line x1="711" y1="177.4" x2="716" y2="177.4" stroke="#181819" stroke-width="1.2"/>
+<text x="706" y="182.4" font-weight="400" font-size="13" fill="#181819" text-anchor="end">55</text>
+<line x1="851.6" y1="313" x2="851.6" y2="318" stroke="#181819" stroke-width="1.2"/>
+<text x="851.6" y="336" font-weight="400" font-size="13" fill="#181819" text-anchor="middle">55</text>
+<line x1="711" y1="132.2" x2="716" y2="132.2" stroke="#181819" stroke-width="1.2"/>
+<text x="706" y="137.2" font-weight="400" font-size="13" fill="#181819" text-anchor="end">65</text>
+<line x1="896.8" y1="313" x2="896.8" y2="318" stroke="#181819" stroke-width="1.2"/>
+<text x="896.8" y="336" font-weight="400" font-size="13" fill="#181819" text-anchor="middle">65</text>
+<line x1="711" y1="87.0" x2="716" y2="87.0" stroke="#181819" stroke-width="1.2"/>
+<text x="706" y="92.0" font-weight="400" font-size="13" fill="#181819" text-anchor="end">75</text>
+<line x1="942.0" y1="313" x2="942.0" y2="318" stroke="#181819" stroke-width="1.2"/>
+<text x="942.0" y="336" font-weight="400" font-size="13" fill="#181819" text-anchor="middle">75</text>
+<text x="829" y="358" font-weight="400" font-size="14" fill="#181819" text-anchor="middle">Predicted risk (%)</text>
+<line x1="716" y1="381" x2="716" y2="461" stroke="#181819" stroke-width="1.2"/>
+<line x1="716" y1="461" x2="942" y2="461" stroke="#181819" stroke-width="1.2"/>
+<line x1="711" y1="461.0" x2="716" y2="461.0" stroke="#181819" stroke-width="1.2"/>
+<text x="706" y="465.0" font-weight="400" font-size="13" fill="#181819" text-anchor="end">0</text>
+<line x1="711" y1="421.0" x2="716" y2="421.0" stroke="#181819" stroke-width="1.2"/>
+<text x="706" y="425.0" font-weight="400" font-size="13" fill="#181819" text-anchor="end">30</text>
+<line x1="711" y1="381.0" x2="716" y2="381.0" stroke="#181819" stroke-width="1.2"/>
+<text x="706" y="385.0" font-weight="400" font-size="13" fill="#181819" text-anchor="end">60</text>
+<text x="753.6666666666666" y="480" font-weight="400" font-size="13" fill="#181819" text-anchor="middle">30–40</text>
+<circle cx="707" cy="497" r="7" fill="none" stroke="#181819" stroke-width="2.4"/>
+<text x="753.6666666666666" y="502" font-weight="400" font-size="13" fill="#181819" text-anchor="middle">3,173</text>
+<circle cx="775.0308888808399" cy="253.7756066813741" r="7" fill="none" stroke="#181819" stroke-width="2.4"/>
+<rect x="735.6666666666666" y="396.211842776927" width="17" height="64.78815722307297" fill="white" stroke="#181819" stroke-width="1.25"/>
+<path d="M707 510l6 11h-12Z" fill="#ae183e" stroke="white" stroke-width=".8"/>
+<text x="753.6666666666666" y="521" font-weight="400" font-size="13" fill="#181819" text-anchor="middle">3,138</text>
+<path d="M774.8349828721053 247.8712555768005l6 11h-12Z" fill="#ae183e" stroke="white" stroke-width=".8"/>
+<rect x="754.6666666666666" y="396.92649310872895" width="17" height="64.07350689127105" fill="#ae183e" stroke="#ae183e" stroke-width="1.25"/>
+<text x="829.0" y="480" font-weight="400" font-size="13" fill="#181819" text-anchor="middle">40–50</text>
+<text x="829.0" y="502" font-weight="400" font-size="13" fill="#181819" text-anchor="middle">3,320</text>
+<circle cx="793.9801297944041" cy="225.4590361445783" r="7" fill="none" stroke="#181819" stroke-width="2.4"/>
+<rect x="811.0" y="393.2103113833589" width="17" height="67.78968861664112" fill="white" stroke="#181819" stroke-width="1.25"/>
+<text x="829.0" y="521" font-weight="400" font-size="13" fill="#181819" text-anchor="middle">3,359</text>
+<path d="M794.1233292472642 219.6344150044656l6 11h-12Z" fill="#ae183e" stroke="white" stroke-width=".8"/>
+<rect x="830.0" y="392.4139867279224" width="17" height="68.5860132720776" fill="#ae183e" stroke="#ae183e" stroke-width="1.25"/>
+<text x="904.3333333333334" y="480" font-weight="400" font-size="13" fill="#181819" text-anchor="middle">50–60</text>
+<text x="904.3333333333334" y="502" font-weight="400" font-size="13" fill="#181819" text-anchor="middle">20</text>
+<circle cx="846.3515087287249" cy="222.6" r="7" fill="none" stroke="#181819" stroke-width="2.4"/>
+<rect x="886.3333333333334" y="460.5916283818275" width="17" height="0.40837161817250944" fill="white" stroke="#181819" stroke-width="1.25"/>
+<text x="904.3333333333334" y="521" font-weight="400" font-size="13" fill="#181819" text-anchor="middle">21</text>
+<path d="M855.0636830266186 247.8095238095238l6 11h-12Z" fill="#ae183e" stroke="white" stroke-width=".8"/>
+<rect x="905.3333333333334" y="460.57120980091884" width="17" height="0.42879019908116334" fill="#ae183e" stroke="#ae183e" stroke-width="1.25"/>
+<line x1="23" y1="538" x2="975" y2="538" stroke="#a9aaae" stroke-width="1.2"/>
+<text x="24" y="560" font-weight="400" font-size="13" fill="#181819" text-anchor="start">The bars show the share of applications in each risk range. The numbers below count applications.</text>
+<text x="24" y="581" font-weight="400" font-size="13" fill="#53565c" text-anchor="start">Only a few predictions fell in the 50–60% range. Ranges with fewer than 20 applications are hidden.</text>
+</g></svg>

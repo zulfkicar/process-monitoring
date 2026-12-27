@@ -1,0 +1,146 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="617" viewBox="0 0 1000 617" role="img" aria-labelledby="title desc">
+<title id="title">Weekly changes in reviews and prediction error</title><desc id="desc">Some weeks the review list included more files later marked incomplete. Other weeks it included fewer. The prediction error stayed lower whichever week was left out.</desc>
+<rect width="100%" height="100%" fill="white"/>
+<g font-family="Arial, Helvetica, sans-serif" fill="#181819">
+<text x="68" y="26" font-weight="700" font-size="16" fill="#181819" text-anchor="start">Change in incomplete applications found each week</text>
+<rect x="583" y="15" width="14" height="12" fill="#181819" stroke="none" stroke-width="1"/>
+<text x="605" y="26" font-weight="400" font-size="14" fill="#181819" text-anchor="start">All scores</text>
+<rect x="770" y="15" width="14" height="12" fill="#ae183e" stroke="none" stroke-width="1"/>
+<text x="792" y="26" font-weight="400" font-size="14" fill="#181819" text-anchor="start">Multiple offers only</text>
+<line x1="71" y1="168.0" x2="980" y2="168.0" stroke="#181819" stroke-width="1.2"/>
+<line x1="71" y1="261.3333333333333" x2="71" y2="74.66666666666666" stroke="#181819" stroke-width="1.2"/>
+<line x1="66" y1="261.3333333333333" x2="71" y2="261.3333333333333" stroke="#181819" stroke-width="1.2"/>
+<text x="60" y="265.3333333333333" font-weight="400" font-size="13" fill="#181819" text-anchor="end">−4</text>
+<line x1="66" y1="214.66666666666666" x2="71" y2="214.66666666666666" stroke="#181819" stroke-width="1.2"/>
+<text x="60" y="218.66666666666666" font-weight="400" font-size="13" fill="#181819" text-anchor="end">−2</text>
+<line x1="66" y1="168.0" x2="71" y2="168.0" stroke="#181819" stroke-width="1.2"/>
+<text x="60" y="172.0" font-weight="400" font-size="13" fill="#181819" text-anchor="end">0</text>
+<line x1="66" y1="121.33333333333334" x2="71" y2="121.33333333333334" stroke="#181819" stroke-width="1.2"/>
+<text x="60" y="125.33333333333334" font-weight="400" font-size="13" fill="#181819" text-anchor="end">+2</text>
+<line x1="66" y1="74.66666666666666" x2="71" y2="74.66666666666666" stroke="#181819" stroke-width="1.2"/>
+<text x="60" y="78.66666666666666" font-weight="400" font-size="13" fill="#181819" text-anchor="end">+4</text>
+<text x="21" y="169" font-weight="400" font-size="14" fill="#181819" text-anchor="middle" transform="rotate(-90 21 169)">Net change (files)</text>
+<text x="68" y="310" font-weight="700" font-size="16" fill="#181819" text-anchor="start">Change in prediction error with one week left out</text>
+<line x1="757" y1="306" x2="793" y2="306" stroke="#53565c" stroke-width="1.6" stroke-dasharray="6 4"/>
+<text x="802" y="310" font-weight="400" font-size="14" fill="#181819" text-anchor="start">All weeks included</text>
+<line x1="71" y1="343" x2="71" y2="478" stroke="#181819" stroke-width="1.2"/>
+<line x1="71" y1="343" x2="980" y2="343" stroke="#181819" stroke-width="1.2"/>
+<line x1="71" y1="478" x2="980" y2="478" stroke="#181819" stroke-width="1.2"/>
+<line x1="66" y1="478.0" x2="71" y2="478.0" stroke="#181819" stroke-width="1.2"/>
+<text x="61" y="483.0" font-weight="400" font-size="13" fill="#181819" text-anchor="end">-0.75</text>
+<line x1="66" y1="433.0" x2="71" y2="433.0" stroke="#181819" stroke-width="1.2"/>
+<text x="61" y="438.0" font-weight="400" font-size="13" fill="#181819" text-anchor="end">-0.50</text>
+<line x1="66" y1="388.0" x2="71" y2="388.0" stroke="#181819" stroke-width="1.2"/>
+<text x="61" y="393.0" font-weight="400" font-size="13" fill="#181819" text-anchor="end">-0.25</text>
+<line x1="66" y1="343.0" x2="71" y2="343.0" stroke="#181819" stroke-width="1.2"/>
+<text x="61" y="348.0" font-weight="400" font-size="13" fill="#181819" text-anchor="end">0</text>
+<text x="19" y="410" font-weight="400" font-size="14" fill="#181819" text-anchor="middle" transform="rotate(-90 19 410)">Brier change (× 1,000)</text>
+<line x1="71" y1="437.4863746118888" x2="980" y2="437.4863746118888" stroke="#53565c" stroke-width="1.7" stroke-dasharray="6 4"/>
+<rect x="90" y="168.0" width="19" height="0.0" fill="#181819" stroke="none" stroke-width="1"/>
+<line x1="90" y1="168.0" x2="109" y2="168.0" stroke="#181819" stroke-width="3"/>
+<rect x="111" y="168.0" width="19" height="0.0" fill="#ae183e" stroke="none" stroke-width="1"/>
+<line x1="111" y1="168.0" x2="130" y2="168.0" stroke="#ae183e" stroke-width="3"/>
+<rect x="106" y="434.64212525801616" width="8" height="8" fill="#ae183e" stroke="none" stroke-width="1"/>
+<line x1="110" y1="478" x2="110" y2="483" stroke="#181819" stroke-width="1.2"/>
+<text x="110" y="500" font-weight="400" font-size="13" fill="#181819" text-anchor="middle">1 Oct</text>
+<text x="110" y="527" font-weight="400" font-size="13" fill="#181819" text-anchor="middle">27</text>
+<rect x="155" y="168.0" width="19" height="70.0" fill="#181819" stroke="none" stroke-width="1"/>
+<rect x="176" y="168.0" width="19" height="0.0" fill="#ae183e" stroke="none" stroke-width="1"/>
+<line x1="176" y1="168.0" x2="195" y2="168.0" stroke="#ae183e" stroke-width="3"/>
+<line x1="110" y1="438.64212525801616" x2="175" y2="425.52571941211346" stroke="#ae183e" stroke-width="2.1"/>
+<rect x="171" y="421.52571941211346" width="8" height="8" fill="#ae183e" stroke="none" stroke-width="1"/>
+<line x1="175" y1="478" x2="175" y2="483" stroke="#181819" stroke-width="1.2"/>
+<text x="175" y="500" font-weight="400" font-size="13" fill="#181819" text-anchor="middle">3 Oct</text>
+<text x="175" y="527" font-weight="400" font-size="13" fill="#181819" text-anchor="middle">63</text>
+<rect x="220" y="144.66666666666666" width="19" height="23.333333333333343" fill="#181819" stroke="none" stroke-width="1"/>
+<rect x="241" y="168.0" width="19" height="0.0" fill="#ae183e" stroke="none" stroke-width="1"/>
+<line x1="241" y1="168.0" x2="260" y2="168.0" stroke="#ae183e" stroke-width="3"/>
+<line x1="175" y1="425.52571941211346" x2="240" y2="454.55604673951876" stroke="#ae183e" stroke-width="2.1"/>
+<rect x="236" y="450.55604673951876" width="8" height="8" fill="#ae183e" stroke="none" stroke-width="1"/>
+<line x1="240" y1="478" x2="240" y2="483" stroke="#181819" stroke-width="1.2"/>
+<text x="240" y="500" font-weight="400" font-size="13" fill="#181819" text-anchor="middle">10 Oct</text>
+<text x="240" y="527" font-weight="400" font-size="13" fill="#181819" text-anchor="middle">65</text>
+<rect x="285" y="98.0" width="19" height="70.0" fill="#181819" stroke="none" stroke-width="1"/>
+<rect x="306" y="168.0" width="19" height="0.0" fill="#ae183e" stroke="none" stroke-width="1"/>
+<line x1="306" y1="168.0" x2="325" y2="168.0" stroke="#ae183e" stroke-width="3"/>
+<line x1="240" y1="454.55604673951876" x2="305" y2="436.9602093093524" stroke="#ae183e" stroke-width="2.1"/>
+<rect x="301" y="432.9602093093524" width="8" height="8" fill="#ae183e" stroke="none" stroke-width="1"/>
+<line x1="305" y1="478" x2="305" y2="483" stroke="#181819" stroke-width="1.2"/>
+<text x="305" y="500" font-weight="400" font-size="13" fill="#181819" text-anchor="middle">17 Oct</text>
+<text x="305" y="527" font-weight="400" font-size="13" fill="#181819" text-anchor="middle">65</text>
+<rect x="350" y="98.0" width="19" height="70.0" fill="#181819" stroke="none" stroke-width="1"/>
+<rect x="371" y="121.33333333333334" width="19" height="46.66666666666666" fill="#ae183e" stroke="none" stroke-width="1"/>
+<line x1="305" y1="436.9602093093524" x2="370" y2="454.8778024761897" stroke="#ae183e" stroke-width="2.1"/>
+<rect x="366" y="450.8778024761897" width="8" height="8" fill="#ae183e" stroke="none" stroke-width="1"/>
+<line x1="370" y1="478" x2="370" y2="483" stroke="#181819" stroke-width="1.2"/>
+<text x="370" y="500" font-weight="400" font-size="13" fill="#181819" text-anchor="middle">24 Oct</text>
+<text x="370" y="527" font-weight="400" font-size="13" fill="#181819" text-anchor="middle">71</text>
+<rect x="415" y="160.22222222222223" width="19" height="7.7777777777777715" fill="#181819" stroke="none" stroke-width="1"/>
+<rect x="436" y="156.33333333333331" width="19" height="11.666666666666686" fill="#ae183e" stroke="none" stroke-width="1"/>
+<line x1="370" y1="454.8778024761897" x2="435" y2="430.9010316017675" stroke="#ae183e" stroke-width="2.1"/>
+<rect x="431" y="426.9010316017675" width="8" height="8" fill="#ae183e" stroke="none" stroke-width="1"/>
+<line x1="435" y1="478" x2="435" y2="483" stroke="#181819" stroke-width="1.2"/>
+<text x="435" y="500" font-weight="400" font-size="13" fill="#181819" text-anchor="middle">31 Oct</text>
+<text x="435" y="527" font-weight="400" font-size="13" fill="#181819" text-anchor="middle">68</text>
+<rect x="480" y="140.0" width="19" height="28.0" fill="#181819" stroke="none" stroke-width="1"/>
+<rect x="501" y="154.0" width="19" height="14.0" fill="#ae183e" stroke="none" stroke-width="1"/>
+<line x1="435" y1="430.9010316017675" x2="500" y2="440.033834727993" stroke="#ae183e" stroke-width="2.1"/>
+<rect x="496" y="436.033834727993" width="8" height="8" fill="#ae183e" stroke="none" stroke-width="1"/>
+<line x1="500" y1="478" x2="500" y2="483" stroke="#181819" stroke-width="1.2"/>
+<text x="500" y="500" font-weight="400" font-size="13" fill="#181819" text-anchor="middle">7 Nov</text>
+<text x="500" y="527" font-weight="400" font-size="13" fill="#181819" text-anchor="middle">64</text>
+<rect x="545" y="168.0" width="19" height="46.66666666666666" fill="#181819" stroke="none" stroke-width="1"/>
+<rect x="566" y="121.33333333333334" width="19" height="46.66666666666666" fill="#ae183e" stroke="none" stroke-width="1"/>
+<line x1="500" y1="440.033834727993" x2="565" y2="448.9103326558118" stroke="#ae183e" stroke-width="2.1"/>
+<rect x="561" y="444.9103326558118" width="8" height="8" fill="#ae183e" stroke="none" stroke-width="1"/>
+<line x1="565" y1="478" x2="565" y2="483" stroke="#181819" stroke-width="1.2"/>
+<text x="565" y="500" font-weight="400" font-size="13" fill="#181819" text-anchor="middle">14 Nov</text>
+<text x="565" y="527" font-weight="400" font-size="13" fill="#181819" text-anchor="middle">59</text>
+<rect x="610" y="168.0" width="19" height="93.33333333333331" fill="#181819" stroke="none" stroke-width="1"/>
+<rect x="631" y="168.0" width="19" height="15.555555555555571" fill="#ae183e" stroke="none" stroke-width="1"/>
+<line x1="565" y1="448.9103326558118" x2="630" y2="455.4825027716338" stroke="#ae183e" stroke-width="2.1"/>
+<rect x="626" y="451.4825027716338" width="8" height="8" fill="#ae183e" stroke="none" stroke-width="1"/>
+<line x1="630" y1="478" x2="630" y2="483" stroke="#181819" stroke-width="1.2"/>
+<text x="630" y="500" font-weight="400" font-size="13" fill="#181819" text-anchor="middle">21 Nov</text>
+<text x="630" y="527" font-weight="400" font-size="13" fill="#181819" text-anchor="middle">60</text>
+<rect x="675" y="168.0" width="19" height="23.333333333333314" fill="#181819" stroke="none" stroke-width="1"/>
+<rect x="696" y="144.66666666666666" width="19" height="23.333333333333343" fill="#ae183e" stroke="none" stroke-width="1"/>
+<line x1="630" y1="455.4825027716338" x2="695" y2="430.59056176656486" stroke="#ae183e" stroke-width="2.1"/>
+<rect x="691" y="426.59056176656486" width="8" height="8" fill="#ae183e" stroke="none" stroke-width="1"/>
+<line x1="695" y1="478" x2="695" y2="483" stroke="#181819" stroke-width="1.2"/>
+<text x="695" y="500" font-weight="400" font-size="13" fill="#181819" text-anchor="middle">28 Nov</text>
+<text x="695" y="527" font-weight="400" font-size="13" fill="#181819" text-anchor="middle">64</text>
+<rect x="740" y="140.7777777777778" width="19" height="27.2222222222222" fill="#181819" stroke="none" stroke-width="1"/>
+<rect x="761" y="121.33333333333334" width="19" height="46.66666666666666" fill="#ae183e" stroke="none" stroke-width="1"/>
+<line x1="695" y1="430.59056176656486" x2="760" y2="402.3292281006612" stroke="#ae183e" stroke-width="2.1"/>
+<rect x="756" y="398.3292281006612" width="8" height="8" fill="#ae183e" stroke="none" stroke-width="1"/>
+<line x1="760" y1="478" x2="760" y2="483" stroke="#181819" stroke-width="1.2"/>
+<text x="760" y="500" font-weight="400" font-size="13" fill="#181819" text-anchor="middle">5 Dec</text>
+<text x="760" y="527" font-weight="400" font-size="13" fill="#181819" text-anchor="middle">58</text>
+<rect x="805" y="144.66666666666666" width="19" height="23.333333333333343" fill="#181819" stroke="none" stroke-width="1"/>
+<rect x="826" y="144.66666666666666" width="19" height="23.333333333333343" fill="#ae183e" stroke="none" stroke-width="1"/>
+<line x1="760" y1="402.3292281006612" x2="825" y2="440.6130550238313" stroke="#ae183e" stroke-width="2.1"/>
+<rect x="821" y="436.6130550238313" width="8" height="8" fill="#ae183e" stroke="none" stroke-width="1"/>
+<line x1="825" y1="478" x2="825" y2="483" stroke="#181819" stroke-width="1.2"/>
+<text x="825" y="500" font-weight="400" font-size="13" fill="#181819" text-anchor="middle">12 Dec</text>
+<text x="825" y="527" font-weight="400" font-size="13" fill="#181819" text-anchor="middle">64</text>
+<rect x="870" y="98.0" width="19" height="70.0" fill="#181819" stroke="none" stroke-width="1"/>
+<rect x="891" y="144.66666666666666" width="19" height="23.333333333333343" fill="#ae183e" stroke="none" stroke-width="1"/>
+<line x1="825" y1="440.6130550238313" x2="890" y2="435.3474637778299" stroke="#ae183e" stroke-width="2.1"/>
+<rect x="886" y="431.3474637778299" width="8" height="8" fill="#ae183e" stroke="none" stroke-width="1"/>
+<line x1="890" y1="478" x2="890" y2="483" stroke="#181819" stroke-width="1.2"/>
+<text x="890" y="500" font-weight="400" font-size="13" fill="#181819" text-anchor="middle">19 Dec</text>
+<text x="890" y="527" font-weight="400" font-size="13" fill="#181819" text-anchor="middle">49</text>
+<rect x="935" y="121.33333333333334" width="19" height="46.66666666666666" fill="#181819" stroke="none" stroke-width="1"/>
+<rect x="956" y="144.66666666666666" width="19" height="23.333333333333343" fill="#ae183e" stroke="none" stroke-width="1"/>
+<line x1="890" y1="435.3474637778299" x2="955" y2="430.650748307765" stroke="#ae183e" stroke-width="2.1"/>
+<rect x="951" y="426.650748307765" width="8" height="8" fill="#ae183e" stroke="none" stroke-width="1"/>
+<line x1="955" y1="478" x2="955" y2="483" stroke="#181819" stroke-width="1.2"/>
+<text x="955" y="500" font-weight="400" font-size="13" fill="#181819" text-anchor="middle">26 Dec</text>
+<text x="955" y="527" font-weight="400" font-size="13" fill="#181819" text-anchor="middle">35</text>
+<text x="68" y="500" font-weight="700" font-size="13" fill="#181819" text-anchor="end">Start</text>
+<text x="68" y="527" font-weight="700" font-size="13" fill="#181819" text-anchor="end">Slots</text>
+<line x1="23" y1="546" x2="980" y2="546" stroke="#a9aaae" stroke-width="1.2"/>
+<text x="23" y="571" font-weight="400" font-size="14" fill="#181819" text-anchor="start">October–December 2016. The first and last weeks are partial. Tied files shared a place.</text>
+<text x="23" y="595" font-weight="400" font-size="13" fill="#53565c" text-anchor="start">Every point stays below zero. No single week explains the drop in prediction error.</text>
+</g></svg>

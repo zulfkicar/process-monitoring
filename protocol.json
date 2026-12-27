@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "review_hours": 48,
+  "horizon_hours": 336,
+  "depth": [
+    3,
+    5
+  ],
+  "trees": [
+    100,
+    300
+  ],
+  "length": [
+    8,
+    24
+  ],
+  "learning_rate": 0.05,
+  "seed": 2718,
+  "alternative_seeds": [
+    421,
+    577,
+    809
+  ],
+  "max_edits": 100,
+  "resamples": 2000,
+  "small_cell": 20,
+  "threads": 2
+}

@@ -1,0 +1,9 @@
+time,activity,offer
+2016-05-02T07:00:00Z,A_Create Application,
+2016-05-02T07:30:00Z,O_Create Offer,A
+2016-05-02T07:35:00Z,O_Created,A
+2016-05-02T08:00:00Z,O_Create Offer,B
+2016-05-02T08:15:00Z,O_Created,B
+2016-05-02T09:00:00Z,O_Sent (online only),A
+2016-05-02T11:00:00Z,O_Sent (mail and online),B
+2016-05-02T12:00:00Z,O_Cancelled,A

@@ -1,0 +1,10 @@
+{
+  "exceptions": 0,
+  "strata": {
+    "cancel": 10,
+    "editable": 10,
+    "single": 5,
+    "unresolved": 5
+  },
+  "verified": 30
+}

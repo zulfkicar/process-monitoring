@@ -1,0 +1,16 @@
+private/
+.env
+.env.*
+.venv/
+*.py[cod]
+__pycache__/
+.pytest_cache/
+*.xes
+*.xes.gz
+*.pkl
+*.npz
+*.npy
+*.parquet
+predictions.*
+reviewed.txt
+reliability.svg

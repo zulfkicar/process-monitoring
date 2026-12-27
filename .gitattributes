@@ -1,0 +1,15 @@
+* text=auto eol=lf
+# Preserve the bytes used to record the original experimental checksums.
+# The archived JSON files contain their original Windows line endings.
+*.json -text whitespace=cr-at-eol
+checksums.json text eol=lf
+rates.json text eol=lf
+PROTOCOL.md -text
+audit.py -text
+edits.py -text
+evaluation.py -text
+pilot.py -text
+ppm.py -text
+replay.py -text
+requirements.txt -text
+test_pipeline.py -text

@@ -1,0 +1,76 @@
+{
+  "applications": 31509,
+  "detail": {
+    "cal": {
+      "cancel": 42,
+      "coexistent": 203,
+      "multi": 204,
+      "multi positives": 74,
+      "no future activity": 0,
+      "projection repeats": 0,
+      "quiet after dispatch": 0,
+      "tied": 0
+    },
+    "test": {
+      "cancel": 269,
+      "coexistent": 1272,
+      "multi": 1276,
+      "projection repeats": 0,
+      "quiet after dispatch": 0,
+      "tied": 0
+    },
+    "train": {
+      "cancel": 438,
+      "coexistent": 1907,
+      "multi": 1911,
+      "multi positives": 703,
+      "no future activity": 0,
+      "projection repeats": 0,
+      "quiet after dispatch": 0,
+      "tied": 0
+    },
+    "tune": {
+      "cancel": 153,
+      "coexistent": 837,
+      "multi": 838,
+      "multi positives": 317,
+      "no future activity": 0,
+      "projection repeats": 0,
+      "quiet after dispatch": 0,
+      "tied": 0
+    }
+  },
+  "development_nonexcluded_status_after_exclusion": {
+    "A_Incomplete": 7017
+  },
+  "events": 1202267,
+  "first": "2016-01-01",
+  "funnel": {
+    "cal": 1703,
+    "no dispatch": 147,
+    "outside": 313,
+    "purged cal": 1448,
+    "purged train": 1318,
+    "purged tune": 1279,
+    "status": 798,
+    "test": 7806,
+    "train": 12002,
+    "tune": 4695
+  },
+  "gaps": [],
+  "last": "2017-02-01",
+  "lifecycle": {
+    "O_Sent (mail and online)|complete": 39707,
+    "O_Sent (online only)|complete": 2026
+  },
+  "training_paths": {
+    "O_Create Offer>O_Created": 74,
+    "O_Create Offer>O_Created>O_Cancelled": 305,
+    "O_Create Offer>O_Created>O_Sent (mail and online)": 13448,
+    "O_Create Offer>O_Created>O_Sent (mail and online)>O_Cancelled": 168,
+    "O_Create Offer>O_Created>O_Sent (mail and online)>O_Returned": 97,
+    "O_Create Offer>O_Created>O_Sent (online only)": 151,
+    "O_Create Offer>O_Created>O_Sent (online only)>O_Cancelled": 22,
+    "O_Create Offer>O_Created>O_Sent (online only)>O_Returned": 12
+  }
+}
