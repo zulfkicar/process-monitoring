@@ -79,4 +79,4 @@ Compare the new results with [the original run](RUN.md). A fresh fit creates its
 
 - [Teinemaa et al.](https://arxiv.org/abs/1707.06766) compare ways of predicting outcomes from an unfinished process.
 - [The BPI 2017 event graph](https://research.tue.nl/p/en/datasets/event-graph-of-bpi-challenge-2017) and [HOEG](https://arxiv.org/abs/2404.05316) show ways to keep track of related events.
-- [Calibration plots](https://scikit-learn.org/stable/auto_examples/calibration/plot_calibration_curve.html) compare predicted probabilities with observed rates. [Dimitriadis et al.](https://doi.org/10.1073/pnas.2016191118) discuss how grouping the predictions can affect the chart.
+- [Calibration plots](https://scikit-learn.org/stable/auto_examples/calibration/plot_calibration_curve.html) compare predicted probabilities with observed rates. [Dimitriadis et al.](https://doi.org/10.1073/pnas.2016191118) discuss how grouping the predictions can affect the chart. [Abstract on PubMed](https://pubmed.ncbi.nlm.nih.gov/33597296/).
