@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="335" viewBox="0 0 1000 335" role="img" aria-labelledby="title desc">
+<title id="title">First incomplete statuses per week</title><desc id="desc">Weeks start on Sunday in 2016. Counts include each application once.</desc>
+<rect width="100%" height="100%" fill="white"/>
+<g font-family="Arial, Helvetica, sans-serif" fill="#181819">
+<text x="24" y="30" font-weight="700" font-size="20" fill="#181819" text-anchor="start">First incomplete statuses per week</text>
+<rect x="734.3137254901961" y="55" width="228.68627450980387" height="200" fill="#fbecef" stroke="none" stroke-width="1"/>
+<line x1="60" y1="255.0" x2="965" y2="255.0" stroke="#dedee1" stroke-width="1"/>
+<text x="48" y="260.0" font-weight="400" font-size="15" fill="#53565c" text-anchor="end">0</text>
+<line x1="60" y1="215.0" x2="965" y2="215.0" stroke="#dedee1" stroke-width="1"/>
+<text x="48" y="220.0" font-weight="400" font-size="15" fill="#53565c" text-anchor="end">100</text>
+<line x1="60" y1="175.0" x2="965" y2="175.0" stroke="#dedee1" stroke-width="1"/>
+<text x="48" y="180.0" font-weight="400" font-size="15" fill="#53565c" text-anchor="end">200</text>
+<line x1="60" y1="135.0" x2="965" y2="135.0" stroke="#dedee1" stroke-width="1"/>
+<text x="48" y="140.0" font-weight="400" font-size="15" fill="#53565c" text-anchor="end">300</text>
+<line x1="60" y1="95.0" x2="965" y2="95.0" stroke="#dedee1" stroke-width="1"/>
+<text x="48" y="100.0" font-weight="400" font-size="15" fill="#53565c" text-anchor="end">400</text>
+<line x1="60" y1="55.0" x2="965" y2="55.0" stroke="#dedee1" stroke-width="1"/>
+<text x="48" y="60.0" font-weight="400" font-size="15" fill="#53565c" text-anchor="end">500</text>
+<text x="70.0" y="281" font-weight="400" font-size="14" fill="#181819" text-anchor="middle">Jan</text>
+<text x="156.27450980392157" y="281" font-weight="400" font-size="14" fill="#181819" text-anchor="middle">Feb</text>
+<text x="225.2941176470588" y="281" font-weight="400" font-size="14" fill="#181819" text-anchor="middle">Mar</text>
+<text x="294.3137254901961" y="281" font-weight="400" font-size="14" fill="#181819" text-anchor="middle">Apr</text>
+<text x="363.3333333333333" y="281" font-weight="400" font-size="14" fill="#181819" text-anchor="middle">May</text>
+<text x="449.6078431372549" y="281" font-weight="400" font-size="14" fill="#181819" text-anchor="middle">Jun</text>
+<text x="518.6274509803922" y="281" font-weight="400" font-size="14" fill="#181819" text-anchor="middle">Jul</text>
+<text x="604.9019607843137" y="281" font-weight="400" font-size="14" fill="#181819" text-anchor="middle">Aug</text>
+<text x="673.9215686274509" y="281" font-weight="400" font-size="14" fill="#181819" text-anchor="middle">Sep</text>
+<text x="742.9411764705883" y="281" font-weight="400" font-size="14" fill="#181819" text-anchor="middle">Oct</text>
+<text x="829.2156862745098" y="281" font-weight="400" font-size="14" fill="#181819" text-anchor="middle">Nov</text>
+<text x="898.2352941176471" y="281" font-weight="400" font-size="14" fill="#181819" text-anchor="middle">Dec</text>
+<line x1="87.25490196078431" y1="193.4" x2="104.50980392156862" y2="178.6" stroke="#181819" stroke-width="2.6"/>
+<line x1="104.50980392156862" y1="178.6" x2="121.76470588235294" y2="195.0" stroke="#181819" stroke-width="2.6"/>
+<line x1="121.76470588235294" y1="195.0" x2="139.01960784313724" y2="153.39999999999998" stroke="#181819" stroke-width="2.6"/>
+<line x1="139.01960784313724" y1="153.39999999999998" x2="156.27450980392157" y2="166.2" stroke="#181819" stroke-width="2.6"/>
+<line x1="156.27450980392157" y1="166.2" x2="173.52941176470588" y2="135.0" stroke="#181819" stroke-width="2.6"/>
+<line x1="173.52941176470588" y1="135.0" x2="190.7843137254902" y2="185.39999999999998" stroke="#181819" stroke-width="2.6"/>
+<line x1="190.7843137254902" y1="185.39999999999998" x2="208.0392156862745" y2="147.8" stroke="#181819" stroke-width="2.6"/>
+<line x1="208.0392156862745" y1="147.8" x2="225.2941176470588" y2="132.6" stroke="#181819" stroke-width="2.6"/>
+<line x1="225.2941176470588" y1="132.6" x2="242.54901960784315" y2="161.8" stroke="#181819" stroke-width="2.6"/>
+<line x1="242.54901960784315" y1="161.8" x2="259.80392156862746" y2="187.0" stroke="#181819" stroke-width="2.6"/>
+<line x1="259.80392156862746" y1="187.0" x2="277.05882352941177" y2="168.6" stroke="#181819" stroke-width="2.6"/>
+<line x1="277.05882352941177" y1="168.6" x2="294.3137254901961" y2="145.8" stroke="#181819" stroke-width="2.6"/>
+<line x1="294.3137254901961" y1="145.8" x2="311.5686274509804" y2="175.8" stroke="#181819" stroke-width="2.6"/>
+<line x1="311.5686274509804" y1="175.8" x2="328.8235294117647" y2="155.0" stroke="#181819" stroke-width="2.6"/>
+<line x1="328.8235294117647" y1="155.0" x2="346.078431372549" y2="186.2" stroke="#181819" stroke-width="2.6"/>
+<line x1="346.078431372549" y1="186.2" x2="363.3333333333333" y2="169.39999999999998" stroke="#181819" stroke-width="2.6"/>
+<line x1="363.3333333333333" y1="169.39999999999998" x2="380.5882352941176" y2="141.8" stroke="#181819" stroke-width="2.6"/>
+<line x1="380.5882352941176" y1="141.8" x2="397.84313725490193" y2="153.39999999999998" stroke="#181819" stroke-width="2.6"/>
+<line x1="397.84313725490193" y1="153.39999999999998" x2="415.0980392156863" y2="181.39999999999998" stroke="#181819" stroke-width="2.6"/>
+<line x1="415.0980392156863" y1="181.39999999999998" x2="432.3529411764706" y2="164.2" stroke="#181819" stroke-width="2.6"/>
+<line x1="432.3529411764706" y1="164.2" x2="449.6078431372549" y2="159.0" stroke="#181819" stroke-width="2.6"/>
+<line x1="449.6078431372549" y1="159.0" x2="466.8627450980392" y2="137.0" stroke="#181819" stroke-width="2.6"/>
+<line x1="466.8627450980392" y1="137.0" x2="484.11764705882354" y2="141.8" stroke="#181819" stroke-width="2.6"/>
+<line x1="484.11764705882354" y1="141.8" x2="501.37254901960785" y2="169.0" stroke="#181819" stroke-width="2.6"/>
+<line x1="501.37254901960785" y1="169.0" x2="518.6274509803922" y2="98.6" stroke="#181819" stroke-width="2.6"/>
+<line x1="518.6274509803922" y1="98.6" x2="535.8823529411765" y2="88.19999999999999" stroke="#181819" stroke-width="2.6"/>
+<line x1="535.8823529411765" y1="88.19999999999999" x2="553.1372549019608" y2="81.0" stroke="#181819" stroke-width="2.6"/>
+<line x1="553.1372549019608" y1="81.0" x2="570.3921568627451" y2="140.2" stroke="#181819" stroke-width="2.6"/>
+<line x1="570.3921568627451" y1="140.2" x2="587.6470588235294" y2="112.19999999999999" stroke="#181819" stroke-width="2.6"/>
+<line x1="587.6470588235294" y1="112.19999999999999" x2="604.9019607843137" y2="118.6" stroke="#181819" stroke-width="2.6"/>
+<line x1="604.9019607843137" y1="118.6" x2="622.156862745098" y2="91.0" stroke="#181819" stroke-width="2.6"/>
+<line x1="622.156862745098" y1="91.0" x2="639.4117647058823" y2="166.6" stroke="#181819" stroke-width="2.6"/>
+<line x1="639.4117647058823" y1="166.6" x2="656.6666666666666" y2="128.6" stroke="#181819" stroke-width="2.6"/>
+<line x1="656.6666666666666" y1="128.6" x2="673.9215686274509" y2="102.19999999999999" stroke="#181819" stroke-width="2.6"/>
+<line x1="673.9215686274509" y1="102.19999999999999" x2="691.1764705882352" y2="93.79999999999998" stroke="#181819" stroke-width="2.6"/>
+<line x1="691.1764705882352" y1="93.79999999999998" x2="708.4313725490196" y2="137.0" stroke="#181819" stroke-width="2.6"/>
+<line x1="708.4313725490196" y1="137.0" x2="725.6862745098039" y2="141.0" stroke="#181819" stroke-width="2.6"/>
+<line x1="725.6862745098039" y1="141.0" x2="742.9411764705883" y2="69.39999999999998" stroke="#181819" stroke-width="2.6"/>
+<line x1="742.9411764705883" y1="69.39999999999998" x2="760.1960784313726" y2="96.6" stroke="#181819" stroke-width="2.6"/>
+<line x1="760.1960784313726" y1="96.6" x2="777.4509803921569" y2="115.0" stroke="#181819" stroke-width="2.6"/>
+<line x1="777.4509803921569" y1="115.0" x2="794.7058823529412" y2="161.39999999999998" stroke="#181819" stroke-width="2.6"/>
+<line x1="794.7058823529412" y1="161.39999999999998" x2="811.9607843137255" y2="122.19999999999999" stroke="#181819" stroke-width="2.6"/>
+<line x1="811.9607843137255" y1="122.19999999999999" x2="829.2156862745098" y2="118.19999999999999" stroke="#181819" stroke-width="2.6"/>
+<line x1="829.2156862745098" y1="118.19999999999999" x2="846.4705882352941" y2="101.79999999999998" stroke="#181819" stroke-width="2.6"/>
+<line x1="846.4705882352941" y1="101.79999999999998" x2="863.7254901960785" y2="154.2" stroke="#181819" stroke-width="2.6"/>
+<line x1="863.7254901960785" y1="154.2" x2="880.9803921568628" y2="127.0" stroke="#181819" stroke-width="2.6"/>
+<line x1="880.9803921568628" y1="127.0" x2="898.2352941176471" y2="103.4" stroke="#181819" stroke-width="2.6"/>
+<line x1="898.2352941176471" y1="103.4" x2="915.4901960784314" y2="146.2" stroke="#181819" stroke-width="2.6"/>
+<line x1="915.4901960784314" y1="146.2" x2="932.7450980392157" y2="115.0" stroke="#181819" stroke-width="2.6"/>
+<line x1="932.7450980392157" y1="115.0" x2="950.0" y2="183.8" stroke="#181819" stroke-width="2.6"/>
+<text x="24" y="318" font-weight="400" font-size="15" fill="#53565c" text-anchor="start">Shading marks the 13 forecast weeks. The first week had fewer than 20 cases and is hidden.</text>
+</g></svg>

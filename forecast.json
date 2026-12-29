@@ -1,0 +1,240 @@
+{
+  "history": [
+    null,
+    154,
+    191,
+    150,
+    254,
+    222,
+    300,
+    174,
+    268,
+    306,
+    233,
+    170,
+    216,
+    273,
+    198,
+    250,
+    172,
+    214,
+    283,
+    254,
+    184,
+    227,
+    240,
+    295,
+    283,
+    215,
+    391,
+    417,
+    435,
+    287,
+    357,
+    341,
+    410,
+    221,
+    316,
+    382,
+    403,
+    295,
+    285,
+    464,
+    396,
+    350,
+    234,
+    332,
+    342,
+    383,
+    252,
+    320,
+    379,
+    272,
+    350,
+    178
+  ],
+  "scores": {
+    "Four-week mean": {
+      "mae": 62.23076923076923,
+      "rmse": 77.74514577970571
+    },
+    "Linear regression": {
+      "mae": 60.14076190666174,
+      "rmse": 71.2200454765345
+    },
+    "Linear regression without multi": {
+      "mae": 59.64795809228284,
+      "rmse": 70.72877371725939
+    },
+    "Previous week": {
+      "mae": 90.23076923076923,
+      "rmse": 102.28354255168853
+    },
+    "Random forest": {
+      "mae": 65.33650402588863,
+      "rmse": 77.24769057288698
+    },
+    "Random forest without multi": {
+      "mae": 65.8790143883894,
+      "rmse": 78.24955419610268
+    }
+  },
+  "weeks": [
+    {
+      "actual": 464,
+      "predictions": {
+        "Four-week mean": 341.25,
+        "Linear regression": 339.9080377903663,
+        "Linear regression without multi": 340.84085512165274,
+        "Previous week": 285.0,
+        "Random forest": 329.8599877344878,
+        "Random forest without multi": 326.59748773448774
+      },
+      "start": "2016-10-02"
+    },
+    {
+      "actual": 396,
+      "predictions": {
+        "Four-week mean": 361.75,
+        "Linear regression": 309.92488071941733,
+        "Linear regression without multi": 312.57355905378716,
+        "Previous week": 464.0,
+        "Random forest": 309.20260930735935,
+        "Random forest without multi": 307.3422685786436
+      },
+      "start": "2016-10-09"
+    },
+    {
+      "actual": 350,
+      "predictions": {
+        "Four-week mean": 360.0,
+        "Linear regression": 316.73790452888164,
+        "Linear regression without multi": 318.3096613170861,
+        "Previous week": 396.0,
+        "Random forest": 299.782093975469,
+        "Random forest without multi": 302.31466063103574
+      },
+      "start": "2016-10-16"
+    },
+    {
+      "actual": 234,
+      "predictions": {
+        "Four-week mean": 373.75,
+        "Linear regression": 328.8478497454582,
+        "Linear regression without multi": 328.5273239444943,
+        "Previous week": 350.0,
+        "Random forest": 329.5532925685426,
+        "Random forest without multi": 332.95933928571424
+      },
+      "start": "2016-10-23"
+    },
+    {
+      "actual": 332,
+      "predictions": {
+        "Four-week mean": 361.0,
+        "Linear regression": 336.703214834582,
+        "Linear regression without multi": 337.8559281664202,
+        "Previous week": 234.0,
+        "Random forest": 313.74537733100226,
+        "Random forest without multi": 310.27806275668775
+      },
+      "start": "2016-10-30"
+    },
+    {
+      "actual": 342,
+      "predictions": {
+        "Four-week mean": 328.0,
+        "Linear regression": 317.9267739636056,
+        "Linear regression without multi": 319.20805113033754,
+        "Previous week": 332.0,
+        "Random forest": 336.137132936508,
+        "Random forest without multi": 334.9882341269841
+      },
+      "start": "2016-11-06"
+    },
+    {
+      "actual": 383,
+      "predictions": {
+        "Four-week mean": 314.5,
+        "Linear regression": 309.2633568994139,
+        "Linear regression without multi": 312.44943075355906,
+        "Previous week": 342.0,
+        "Random forest": 300.5809348845599,
+        "Random forest without multi": 298.73090331890324
+      },
+      "start": "2016-11-13"
+    },
+    {
+      "actual": 252,
+      "predictions": {
+        "Four-week mean": 322.75,
+        "Linear regression": 297.2061406476581,
+        "Linear regression without multi": 300.666455729218,
+        "Previous week": 383.0,
+        "Random forest": 272.6242595737598,
+        "Random forest without multi": 268.79448973248986
+      },
+      "start": "2016-11-20"
+    },
+    {
+      "actual": 320,
+      "predictions": {
+        "Four-week mean": 327.25,
+        "Linear regression": 301.79660926266615,
+        "Linear regression without multi": 304.4312236496228,
+        "Previous week": 252.0,
+        "Random forest": 278.88218975468976,
+        "Random forest without multi": 278.29735245310246
+      },
+      "start": "2016-11-27"
+    },
+    {
+      "actual": 379,
+      "predictions": {
+        "Four-week mean": 324.25,
+        "Linear regression": 269.1719163019219,
+        "Linear regression without multi": 270.1596324083246,
+        "Previous week": 320.0,
+        "Random forest": 271.6788272005772,
+        "Random forest without multi": 275.2368513708514
+      },
+      "start": "2016-12-04"
+    },
+    {
+      "actual": 272,
+      "predictions": {
+        "Four-week mean": 333.5,
+        "Linear regression": 283.0400622151142,
+        "Linear regression without multi": 282.5937725483813,
+        "Previous week": 379.0,
+        "Random forest": 262.4407651515152,
+        "Random forest without multi": 265.06609505772013
+      },
+      "start": "2016-12-11"
+    },
+    {
+      "actual": 350,
+      "predictions": {
+        "Four-week mean": 305.75,
+        "Linear regression": 263.11460654281336,
+        "Linear regression without multi": 262.89161093303534,
+        "Previous week": 272.0,
+        "Random forest": 249.86294444444445,
+        "Random forest without multi": 245.50389880952378
+      },
+      "start": "2016-12-18"
+    },
+    {
+      "actual": 178,
+      "predictions": {
+        "Four-week mean": 330.25,
+        "Linear regression": 247.87672335287624,
+        "Linear regression without multi": 250.6439991785685,
+        "Previous week": 350.0,
+        "Random forest": 275.3698629148628,
+        "Random forest without multi": 275.0291728687978
+      },
+      "start": "2016-12-25"
+    }
+  ]
+}

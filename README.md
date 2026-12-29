@@ -1,43 +1,69 @@
-# Predicting Incomplete Loan Applications from Event Logs
+# The Predictive Value of Offer-Level Information in Loan Applications
 
-A bank may issue several offers for one loan application. Its event log can show that two offers went out on Monday and one was cancelled at noon. If we know which offer was cancelled, we can also tell how long the remaining offer has been open.
+**Course Project · AI-351 Intro to Machine Learning**
 
-I studied whether that extra information helps identify applications that will be marked incomplete in the next 14 days. I also tested a practical constraint: if staff can check only about one in ten applications each morning, would they pick up more incomplete files?
+A bank sends two offers for the same loan application, then cancels one. **Does knowing which offer was cancelled help predict whether the application will be marked incomplete in the next 14 days?**
 
-![Two offers were sent at 09:00 and 11:00 on Monday. At Thursday midnight, the remaining offer has been open for 61 or 63 hours, depending on which offer was cancelled.](method.svg)
+I tested this in two steps. First, I gave one model the events and their timing, and another the same information plus the links between events and offers. Then I deliberately changed some of those links and retrained the second model. That extra test asks whether the model needs the **correct** links to make better predictions.
 
-## Try the example
+The model with offer links made slightly better predictions. But two of three runs with altered links did better still on the applications where I could change them. **I found little evidence that the model needed the original assignments.**
 
-Run these commands from the project folder with Python 3.13. Neither needs the original loan records or any extra packages.
+[Model comparison](RESULTS.md) · [Weekly forecasts](FORECAST.md) · [Reproduce the analysis](METHODS.md)
 
-```sh
-python example.py
-python verify_results.py
-```
+## Linking events to individual offers
 
-The first command runs the two histories in the figure through the [same code used in the study](replay.py). It changes just one link. The event times are identical, but the open offer is **61 hours old in one case and 63 in the other**. To try a different history, edit a copy of [example.csv](example.csv) and run `python example.py your_file.csv`.
+Suppose the bank sends offer A at 9 am and offer B at 11 am. At noon, one is cancelled. Either way, the sequence reads “sent, sent, cancelled.” Only the offer links tell us how long the surviving offer has been open.
 
-The second command checks the published tables and figures against the saved [aggregate results](results.json).
+![On Monday two offers go out at 09:00 and 11:00. Which one was cancelled changes the surviving offer’s age at review by two hours.](method.svg)
 
-## How I tested it
+## Experimental design
 
-The [BPI Challenge 2017 log](https://doi.org/10.4121/uuid:5f3067df-f10b-45da-b98b-86ae4c7a310b) contains 1.2 million events from 31,509 applications. I replayed each application up to the first midnight at least 48 hours after its first offer went out. Nothing after that time went into the prediction.
+I used 1.2 million events from 31,509 applications in the [BPI Challenge 2017 loan records](https://doi.org/10.4121/uuid:5f3067df-f10b-45da-b98b-86ae4c7a310b). I reconstructed what the log showed at the first midnight UTC at least 48 hours after the bank sent its first offer. Each eligible application entered the review queue once.
 
-Both LightGBM models saw the same events, order and timing. One could also group the events by offer. I used January–September 2016 for training, model selection and calibration, then tested on **7,806 applications from October–December**.
+Both models used LightGBM. Both knew how many offers existed, when the bank created, sent or cancelled them, and how recently each activity occurred. Only the second model could [pair events within an offer](replay.py) to calculate things like the time from creation to dispatch.
 
-## What changed
+I used January through September 2016 to train, tune and calibrate the models. I held October through December aside for testing. Among the **1,276 test applications with multiple offers**, the average squared error of the predicted probabilities (Brier score) fell from 0.24048 to 0.23996. Lower is better.
 
-On the 1,276 applications with more than one offer, the average squared error of the predicted probabilities fell from **0.24048 to 0.23996**. The decrease was small. When I reassigned events to other offers in the same application, two of three runs did slightly better on the 875 files I could change. The scores alone don’t show that correct links made the difference.
+## Offer reassignment experiment
 
-For the daily review list I kept the same 812 places across both models. The table counts applications later marked incomplete, per 100 places.
+The second model gained both the recorded links and extra summaries calculated from them. To separate those effects, I kept the calculations the same and changed which offer an event belonged to.
 
-| Which scores changed | Net change | 95% interval |
-|---|---:|---:|
-| All applications | +0.70 | −1.35 to +2.46 |
-| Only applications with multiple offers | +1.28 | +0.56 to +1.99 |
+Here’s an invented example. Both offers existed before either was sent, so either one could have gone out first. Swapping the two sends changes the shortest and longest wait while preserving every event and timestamp.
 
-Changing only the multiple-offer scores also moved other files across the daily cutoff. Most of the second row’s gain came from **single-offer** applications. The evidence for the multiple-offer group itself was inconclusive. I wouldn’t recommend changing the review list on these results.
+![Offer A was created at 8 am and B at 9 am. Assigning the 10 am send to A and the noon send to B gives waits of 2 and 3 hours. Swapping the assignments gives waits of 4 and 1 hours.](reassignment.svg)
 
-![How many incomplete applications entered or left the review list under each scoring rule.](capacity.svg)
+I only changed links within the same application. I [checked each proposed edit](edits.py) against offer histories seen in training, rejecting changes such as sending an offer before it existed or cancelling it twice. I found at least one plausible change that affected the model inputs for **875 of the 1,276** test applications.
 
-[Full results and weekly comparisons](RESULTS.md) · [Methods and reproduction](METHODS.md) · [Study protocol](PROTOCOL.md) · [Run record](RUN.md)
+I retrained the model three times, each time drawing a new set of plausible assignments. On those same 875 applications, the original links beat one alternative and lost to two. The extra summaries may be useful even when the links behind them are wrong.
+
+## Daily review simulation
+
+I simulated a team with time to check about one in ten applications each morning. Across 7,806 test applications, that gave the team **812 review slots**. Ranking by the model with offer links would have put about **six more files later marked incomplete** on the list. Some weeks it found fewer.
+
+I also changed the scores only for applications with multiple offers. Most of the gain came from single-offer applications moving onto the list as other files changed rank. For the multiple-offer group itself, the estimated gain was 0.37 files per 100 slots, with a 95% interval from −0.62 to +1.35.
+
+![Files that entered or left the review list when the model used offer information](capacity.svg)
+
+## Forecasting next week’s workload
+
+I extended the course project to ask a planning question. How many applications will the bank mark incomplete for the first time next week?
+
+Each Sunday for 13 weeks, I forecast the next seven days using only earlier records. I counted first notices across the whole log, including applications outside the morning review queue. I compared linear regression and a random forest with two simple forecasts, last week’s count and the average of the last four weeks.
+
+![Weekly counts of applications first marked incomplete compared with forecasts from linear regression.](forecast_weekly.svg)
+
+Linear regression missed by **60 applications per week** on average, compared with 62 for the four-week average. It beat that average in only five of the 13 weeks and missed several busy weeks by a wide margin. Adding the number of outstanding files with multiple offers changed the average error by less than one application per week for either regression model.
+
+[Weekly history, forecast errors and methods](FORECAST.md)
+
+## Conclusions and limitations
+
+I wouldn’t change the review queue on this evidence. The small improvement in probability estimates didn’t reliably translate into finding more incomplete files among applications with multiple offers. The study covers one institution and three test months, and the log can’t tell us whether an earlier review would have prevented a problem.
+
+[Study plan](PROTOCOL.md) · [Run record](RUN.md)
+
+## Run the offer example
+
+With Python 3.13, run `python example.py` to see how changing one cancellation changes the age of the remaining offer. Edit a copy of [example.csv](example.csv) to try a different sequence. Run `python verify_results.py` to check the saved classification results. Neither command needs the original loan records or extra packages.
+
+With the [dependencies](requirements.txt) installed, `python report.py` rebuilds the classification figures and `python forecast.py --charts` redraws the weekly forecasts.
